@@ -1,7 +1,7 @@
 Parameter,MBO 1,MBO 2,MBO 3
 Number of LSTM Layers,3,3,3
-Units per Layer,"(23, 97, 85)","(43, 139, 271)","(59, 144, 510)"
+Units per Layer,"(21, 37, 329)","(111, 120, 205)","(77, 105, 309)"
 Learning Rate,0.001,0.001,0.001
 Batch Size,32,32,32
 Optimizer,Adam,Adam,Adam
-"Best Score (Test Accuracy, mean +/- std)",0.8648 +/- 0.0099,0.8898 +/- 0.0068,0.8491 +/- 0.0638
+"Best Score (Test Accuracy, mean +/- std)",0.8648 +/- 0.0202,0.8609 +/- 0.0138,0.8661 +/- 0.0180
